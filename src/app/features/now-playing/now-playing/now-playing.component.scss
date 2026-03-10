@@ -1,0 +1,102 @@
+.now-playing-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 160px); // subtract header and footer height
+  padding: 48px;
+  background: radial-gradient(circle at center, #2a2a2a 0%, #121212 100%);
+}
+
+.content {
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  gap: 64px;
+  align-items: center;
+
+  @media (max-width: 900px) {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.artwork-container {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+
+  @media (max-width: 900px) {
+    justify-content: center;
+  }
+
+  .large-cover {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    aspect-ratio: 1;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 16px 32px rgba(0,0,0,0.5);
+  }
+}
+
+.info-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  color: white;
+
+  h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    line-height: 1.1;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    color: #b3b3b3;
+    margin-bottom: 4px;
+    font-weight: 500;
+  }
+
+  h3.album {
+    font-size: 1.2rem;
+    color: #888;
+    margin-bottom: 32px;
+  }
+
+  .lyrics-placeholder {
+    padding: 24px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    max-width: 500px;
+
+    @media (max-width: 900px) {
+      margin: 0 auto;
+    }
+
+    h4 {
+      margin-top: 0;
+      color: #1db954;
+      font-size: 1.1rem;
+    }
+
+    p {
+      color: #b3b3b3;
+      line-height: 1.8;
+      font-style: italic;
+    }
+  }
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 200px);
+  color: #b3b3b3;
+  
+  h2 { margin-bottom: 8px; }
+}

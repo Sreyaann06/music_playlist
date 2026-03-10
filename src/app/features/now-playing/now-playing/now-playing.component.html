@@ -1,0 +1,27 @@
+<div class="now-playing-page" *ngIf="currentSong">
+  <div class="content">
+    <div class="artwork-container">
+      <img [src]="currentSong.coverImage" alt="Cover Art" class="large-cover mat-elevation-z12">
+    </div>
+
+    <div class="info-container">
+      <h1>{{ currentSong.title }}</h1>
+      <h2>{{ currentSong.artist }}</h2>
+      <h3 class="album">{{ currentSong.album }}</h3>
+
+      <div class="lyrics-placeholder mat-elevation-z2">
+         <h4>Lyrics</h4>
+         <p>
+            (Lyrics feature coming soon) <br/>
+            Enjoy the music!<br/>
+            &bull; &bull; &bull;
+         </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="empty-state" *ngIf="!currentSong">
+   <h2>No song currently playing</h2>
+   <p>Select a song from the library to start listening.</p>
+</div>

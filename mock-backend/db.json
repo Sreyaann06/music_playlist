@@ -1,0 +1,132 @@
+{
+  "songs": [
+    {
+      "id": "1",
+      "title": "Neon Dreams",
+      "artist": "Synthwave Masters",
+      "album": "Retro Future",
+      "genre": "Synthwave",
+      "duration": 215,
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+      "coverImage": "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=300&h=300&fit=crop"
+    },
+    {
+      "id": "2",
+      "title": "Midnight City Lights",
+      "artist": "The Urbanites",
+      "album": "Night Drives",
+      "genre": "Electronic",
+      "duration": 190,
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+      "coverImage": "https://images.unsplash.com/photo-1493225457124-a1a2a5f5f922?w=300&h=300&fit=crop"
+    },
+    {
+      "id": "3",
+      "title": "Acoustic Sunrise",
+      "artist": "Sarah Wood",
+      "album": "Morning Coffee",
+      "genre": "Acoustic",
+      "duration": 185,
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+      "coverImage": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=300&h=300&fit=crop"
+    },
+    {
+      "id": "4",
+      "title": "Electric Ocean",
+      "artist": "Synthwave Masters",
+      "album": "Deep Waves",
+      "genre": "Synthwave",
+      "duration": 240,
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+      "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=300&h=300&fit=crop"
+    },
+    {
+      "id": "5",
+      "title": "Jazz Lounge Serenade",
+      "artist": "The Blue Notes",
+      "album": "Late Night Vibes",
+      "genre": "Jazz",
+      "duration": 270,
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3",
+      "coverImage": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?w=300&h=300&fit=crop"
+    }
+  ],
+  "artists": [
+    {
+      "id": "1",
+      "name": "Synthwave Masters",
+      "bio": "A legendary group from the 2080s who brought neon aesthetic and deep synths back to life.",
+      "imageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300&h=300&fit=crop"
+    },
+    {
+      "id": "2",
+      "name": "The Urbanites",
+      "bio": "Duo focused on capturing the essence of night drives and empty streets.",
+      "imageUrl": "https://images.unsplash.com/photo-1470229722913-7c092bb4ace4?w=300&h=300&fit=crop"
+    },
+    {
+      "id": "3",
+      "name": "Sarah Wood",
+      "bio": "Acoustic artist making songs for cozy mornings.",
+      "imageUrl": "https://images.unsplash.com/photo-1493225457124-a1a2a5f5f922?w=300&h=300&fit=crop"
+    },
+    {
+      "id": "4",
+      "name": "The Blue Notes",
+      "bio": "Contemporary Jazz collective.",
+      "imageUrl": "https://images.unsplash.com/photo-1415201364774-f6fb2816bac1?w=300&h=300&fit=crop"
+    }
+  ],
+  "playlists": [
+    {
+      "id": "1",
+      "name": "Focus Mix",
+      "description": "Instrumental songs suitable for working.",
+      "songs": [
+        {
+          "id": "1",
+          "title": "Neon Dreams",
+          "artist": "Synthwave Masters",
+          "album": "Retro Future",
+          "genre": "Synthwave",
+          "duration": 215,
+          "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+          "coverImage": "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=300&h=300&fit=crop"
+        },
+        {
+          "id": "4",
+          "title": "Electric Ocean",
+          "artist": "Synthwave Masters",
+          "album": "Deep Waves",
+          "genre": "Synthwave",
+          "duration": 240,
+          "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+          "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=300&h=300&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Morning Acoustic",
+      "description": "Start the day with a gentle acoustic vibe.",
+      "songs": [
+        {
+          "id": "3",
+          "title": "Acoustic Sunrise",
+          "artist": "Sarah Wood",
+          "album": "Morning Coffee",
+          "genre": "Acoustic",
+          "duration": 185,
+          "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+          "coverImage": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=300&h=300&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": "3k7uxhh",
+      "name": "Test Playlist",
+      "description": "Description!",
+      "songs": []
+    }
+  ]
+}

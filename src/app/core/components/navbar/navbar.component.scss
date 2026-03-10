@@ -1,0 +1,41 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.nav-links {
+  display: flex;
+  gap: 16px;
+  margin-right: 16px;
+
+  button {
+    font-weight: 400;
+  }
+
+  .active-link {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    font-weight: 500;
+  }
+}
+
+.theme-toggle {
+  margin-left: 8px;
+}

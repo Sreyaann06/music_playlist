@@ -1,0 +1,18 @@
+<mat-toolbar color="primary" class="navbar mat-elevation-z6">
+  <div class="logo-container" routerLink="/songs">
+    <mat-icon class="logo-icon">music_note</mat-icon>
+    <span class="logo-text">MelodyStream</span>
+  </div>
+
+  <div class="nav-links">
+    <a mat-button routerLink="/songs" routerLinkActive="active">Library</a>
+    <a mat-button routerLink="/playlists" routerLinkActive="active">Playlists</a>
+    <a mat-button routerLink="/now-playing" routerLinkActive="active">Now Playing</a>
+  </div>
+
+  <span class="spacer"></span>
+
+  <button mat-icon-button class="theme-toggle" aria-label="Toggle dark mode" matTooltip="Toggle theme">
+    <mat-icon>dark_mode</mat-icon>
+  </button>
+</mat-toolbar>

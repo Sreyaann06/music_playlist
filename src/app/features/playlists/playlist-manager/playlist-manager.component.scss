@@ -1,0 +1,87 @@
+.playlist-manager-container {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+
+    h2 { margin: 0; font-weight: 500; }
+  }
+
+  .favorites-section {
+    margin-bottom: 32px;
+    padding: 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 8px;
+
+    h3 { margin-top: 0; margin-bottom: 12px; font-weight: 500; color: #1db954; }
+    .empty-text { color: #b3b3b3; font-style: italic; }
+  }
+
+  .form-card {
+    margin-bottom: 32px;
+    background-color: var(--mat-card-container-background-color, #282828);
+
+    .playlist-form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 16px;
+
+      .form-field {
+        display: flex;
+        flex-direction: column;
+
+        label {
+          font-size: 14px;
+          margin-bottom: 8px;
+          color: #b3b3b3;
+        }
+
+        input, textarea {
+          background-color: #3e3e3e;
+          border: 1px solid #4a4a4a;
+          color: white;
+          padding: 12px;
+          border-radius: 4px;
+          outline: none;
+          
+          &:focus { border-color: #1db954; }
+        }
+
+        textarea {
+          resize: vertical;
+          min-height: 80px;
+        }
+      }
+    }
+  }
+
+  .playlists-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+  }
+
+  .playlist-card {
+    background-color: var(--mat-card-container-background-color, #1e1e1e);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+
+    mat-card-content { flex: 1; }
+    
+    .description { color: #b3b3b3; font-size: 14px; }
+
+    .card-actions {
+      display: flex;
+      justify-content: flex-end;
+      padding: 8px;
+    }
+  }
+
+  .empty-state { text-align: center; color: #b3b3b3; padding: 48px; }
+}

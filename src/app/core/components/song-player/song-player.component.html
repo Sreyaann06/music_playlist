@@ -1,0 +1,45 @@
+<div class="player-container mat-elevation-z8" *ngIf="currentSong">
+  <div class="song-info">
+    <img [src]="currentSong.coverImage" alt="Cover" class="cover-art">
+    <div class="details">
+      <div class="title">{{ currentSong.title }}</div>
+      <div class="artist">{{ currentSong.artist }}</div>
+    </div>
+  </div>
+
+  <div class="controls-container">
+    <div class="main-controls">
+      <button mat-icon-button color="primary" aria-label="Previous">
+        <mat-icon>skip_previous</mat-icon>
+      </button>
+      
+      <button mat-fab color="primary" class="play-btn" *ngIf="!audioState?.playing" (click)="play()">
+        <mat-icon>play_arrow</mat-icon>
+      </button>
+      
+      <button mat-fab color="primary" class="play-btn" *ngIf="audioState?.playing" (click)="pause()">
+        <mat-icon>pause</mat-icon>
+      </button>
+
+      <button mat-icon-button color="primary" aria-label="Next">
+        <mat-icon>skip_next</mat-icon>
+      </button>
+    </div>
+
+    <div class="progress-bar">
+      <span class="time">{{ audioState?.readableCurrentTime }}</span>
+      <input type="range" 
+             [min]="0" 
+             [max]="audioState?.duration" 
+             [value]="audioState?.currentTime" 
+             (input)="onSliderChange($event)"
+             class="slider">
+      <span class="time">{{ audioState?.readableDuration }}</span>
+    </div>
+  </div>
+
+  <div class="extra-controls">
+    <mat-icon>volume_up</mat-icon>
+    <input type="range" min="0" max="100" value="100" class="volume-slider" (input)="onVolumeChange($event)">
+  </div>
+</div>

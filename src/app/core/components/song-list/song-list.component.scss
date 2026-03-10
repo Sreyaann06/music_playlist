@@ -1,0 +1,62 @@
+.song-list-container {
+  max-width: 1000px;
+  margin: 0 auto;
+
+  h2 {
+    margin-bottom: 24px;
+    font-weight: 500;
+  }
+
+  .list-card {
+    padding: 0;
+    background-color: var(--mat-card-container-background-color, #1e1e1e);
+  }
+
+  .song-item {
+    transition: background-color 0.2s;
+
+    &:hover {
+      background-color: rgba(255, 255, 255, 0.05);
+      cursor: pointer;
+    }
+
+    .song-title {
+      font-weight: 500;
+      color: white;
+    }
+
+    .song-meta {
+      color: #b3b3b3;
+      font-size: 13px;
+    }
+
+    .song-meta-extra {
+      color: #909090;
+      font-size: 12px;
+      font-style: italic;
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+
+      .duration {
+        color: #b3b3b3;
+        font-size: 14px;
+        min-width: 45px;
+        text-align: right;
+      }
+    }
+  }
+
+  .empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+    color: #b3b3b3;
+    gap: 16px;
+  }
+}
